@@ -1,0 +1,6 @@
+{
+  "name": "EcoRuta AI",
+  "description": "Sistema web de centros de reciclaje y puntos de recolección de residuos en Asunción, Paraguay, con mapa interactivo, Supabase y asistente inteligente Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
